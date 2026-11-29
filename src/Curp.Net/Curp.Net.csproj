@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -9,7 +9,7 @@
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageId>Curp.Net</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Israel Iyonsi</Authors>
     <Description>Zero-dependency validator and decoder for the Mexican CURP (Clave Unica de Registro de Poblacion). Validates structure, birth date, federal entity, sex and the check digit, and decodes date of birth, sex and state of birth. AOT-compatible.</Description>
     <PackageTags>mexico;curp;renapo;national-id;validation;decode;kyc;fintech</PackageTags>
